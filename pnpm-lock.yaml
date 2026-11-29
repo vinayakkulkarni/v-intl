@@ -170,8 +170,8 @@ importers:
   .:
     dependencies:
       '@formatjs/intl-durationformat':
-        specifier: ^0.13.0
-        version: 0.13.1
+        specifier: ^0.13.2
+        version: 0.13.2
       vue:
         specifier: ^3.5.46
         version: 3.5.46(typescript@6.0.3)
@@ -718,17 +718,17 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@formatjs/bigdecimal@0.2.11':
-    resolution: {integrity: sha512-HPfzK4SCEU4K++s2GI8h3FaSqdR+F2UbFZ6X9655ZwQj6Enca41ddYyZwDu2nkDeLiBKY5pdXYHjcoAs00/vUQ==}
+  '@formatjs/bigdecimal@0.2.12':
+    resolution: {integrity: sha512-KSFLj/KBZfanDW3BpMytGLrZFB8gGvxbtJkB2NBkw3SW0nR8Yno2Ea2s62vCFaJ4GHfGMWDoXfBxzpfKwOfgAg==}
 
   '@formatjs/fast-memoize@3.1.8':
     resolution: {integrity: sha512-Y9YFFfeBDkAWmLWD3LVNHbHlyELsP2lYRNoY6+QhtPh1/ujCiX5QYBzAqe0cWdkCxKVezHLt0qjWz1veEUV7UA==}
 
-  '@formatjs/intl-durationformat@0.13.1':
-    resolution: {integrity: sha512-CfXwADR6E1PYoK6WsBGE+b9/qGMeYgj2Roj7/zJJN2C5tf8PVq2qIGJLhonCk+UzZVdkl836LbPj0qMJ4rwb3w==}
+  '@formatjs/intl-durationformat@0.13.2':
+    resolution: {integrity: sha512-fP3mpM/8S1L9OXQPkli28xmQhZMEfg/EGub1Yw7/nYKkQqqhdX7xMFZ1QTUFC8epbhM5eIgtGmTqXZ/tNRcAuw==}
 
-  '@formatjs/intl-localematcher@0.10.2':
-    resolution: {integrity: sha512-KvXcVOPLYRQ5s6O0MrHePLIIhkSUm5bZbsEHGmKI3xXoy7hvGxUoagaobAIi8/hc9YabgHvLDFeeqbrjPNIKwg==}
+  '@formatjs/intl-localematcher@0.10.3':
+    resolution: {integrity: sha512-qHGNMjYbewa1uteT7VFPot2+q9glcBMVRQhmQNXgNYia35Arzln7vJ4Zyj6ktm6POzRc3SW/CTAhhSnMQSFvJg==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -5183,16 +5183,16 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@formatjs/bigdecimal@0.2.11': {}
+  '@formatjs/bigdecimal@0.2.12': {}
 
   '@formatjs/fast-memoize@3.1.8': {}
 
-  '@formatjs/intl-durationformat@0.13.1':
+  '@formatjs/intl-durationformat@0.13.2':
     dependencies:
-      '@formatjs/bigdecimal': 0.2.11
-      '@formatjs/intl-localematcher': 0.10.2
+      '@formatjs/bigdecimal': 0.2.12
+      '@formatjs/intl-localematcher': 0.10.3
 
-  '@formatjs/intl-localematcher@0.10.2':
+  '@formatjs/intl-localematcher@0.10.3':
     dependencies:
       '@formatjs/fast-memoize': 3.1.8
 
