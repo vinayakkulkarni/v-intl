@@ -7,6 +7,49 @@
 
 
 
+## [4.0.2](https://github.com/vinayakkulkarni/v-intl/compare/v4.0.1...v4.0.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump @formatjs/intl-durationformat ([#1890](https://github.com/vinayakkulkarni/v-intl/issues/1890)) ([dc29ac8](https://github.com/vinayakkulkarni/v-intl/commit/dc29ac89e21192315c89dc239217720adfdbb375))
+* **deps:** bump @formatjs/intl-durationformat ([#1904](https://github.com/vinayakkulkarni/v-intl/issues/1904)) ([bd8bc95](https://github.com/vinayakkulkarni/v-intl/commit/bd8bc956fbbfaf21c635d8e27e388cf59c3a956b))
+* **deps:** bump @formatjs/intl-durationformat from 0.11.1 to 0.12.0 ([#1882](https://github.com/vinayakkulkarni/v-intl/issues/1882)) ([4004028](https://github.com/vinayakkulkarni/v-intl/commit/400402875d3773fe35860dd2087e6488afb4f879))
+* **deps:** bump @formatjs/intl-durationformat from 0.12.4 to 0.13.0 ([#1897](https://github.com/vinayakkulkarni/v-intl/issues/1897)) ([02fb0d4](https://github.com/vinayakkulkarni/v-intl/commit/02fb0d458827d5ca59ef9fb4c8f4cea26b361d57))
+* **deps:** bump @nuxtjs/color-mode from 4.0.1 to 4.1.0 ([#1880](https://github.com/vinayakkulkarni/v-intl/issues/1880)) ([95f2a4c](https://github.com/vinayakkulkarni/v-intl/commit/95f2a4cc1874e50ac2ade6d1b1760a90c708e50d))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#1909](https://github.com/vinayakkulkarni/v-intl/issues/1909)) ([877c362](https://github.com/vinayakkulkarni/v-intl/commit/877c3627f8d97914d37647b3bfd0a67dee61ee71))
+* **deps:** bump github/codeql-action ([#1898](https://github.com/vinayakkulkarni/v-intl/issues/1898)) ([2064870](https://github.com/vinayakkulkarni/v-intl/commit/2064870012e5776fa714a4bf9bf526d172b76868))
+* **deps:** bump github/codeql-action ([#1902](https://github.com/vinayakkulkarni/v-intl/issues/1902)) ([09ca6f2](https://github.com/vinayakkulkarni/v-intl/commit/09ca6f256c6d9c2e6197847d7d079da665e5d9ee))
+* **deps:** bump node-forge from 1.4.0 to 1.4.2 ([#1883](https://github.com/vinayakkulkarni/v-intl/issues/1883)) ([45a6963](https://github.com/vinayakkulkarni/v-intl/commit/45a69633471ca9f1cd335e0cd33845011e8c1d4e))
+* **deps:** bump node-forge from 1.4.2 to 1.4.3 ([#1891](https://github.com/vinayakkulkarni/v-intl/issues/1891)) ([38b6124](https://github.com/vinayakkulkarni/v-intl/commit/38b61248a2d638c820ffbc6311f290e901424f30))
+* **deps:** bump node-forge from 1.4.3 to 1.4.4 ([#1908](https://github.com/vinayakkulkarni/v-intl/issues/1908)) ([0f05fc3](https://github.com/vinayakkulkarni/v-intl/commit/0f05fc32a68b7a83d2094307d3dfb170d2cc4b55))
+* **deps:** bump nuxt ([#1879](https://github.com/vinayakkulkarni/v-intl/issues/1879)) ([3d11eb9](https://github.com/vinayakkulkarni/v-intl/commit/3d11eb932ece0ff40292b45686d83e23629af115))
+* **deps:** bump nuxt from 4.6.4 to 4.7.0 ([#1905](https://github.com/vinayakkulkarni/v-intl/issues/1905)) ([8dc7a20](https://github.com/vinayakkulkarni/v-intl/commit/8dc7a20bb8f6d9ff27401777bd14b8679c2b43b7))
+* **deps:** bump tar from 7.5.22 to 7.5.24 ([#1911](https://github.com/vinayakkulkarni/v-intl/issues/1911)) ([fe0483b](https://github.com/vinayakkulkarni/v-intl/commit/fe0483b1c24181660b5765e9c7e9ac4677b9fbad))
+* **deps:** bump the actions-minor group with 2 updates ([#1885](https://github.com/vinayakkulkarni/v-intl/issues/1885)) ([799b22a](https://github.com/vinayakkulkarni/v-intl/commit/799b22a6113b3fc6f61edeb5b8f5365d81f0e722))
+* **deps:** bump the npm-production group with 2 updates ([#1887](https://github.com/vinayakkulkarni/v-intl/issues/1887)) ([c3e6c8c](https://github.com/vinayakkulkarni/v-intl/commit/c3e6c8c006b0c08b931a5fa4e0e7d3c7c7543cfd))
+* **deps:** bump vue ([#1900](https://github.com/vinayakkulkarni/v-intl/issues/1900)) ([96594eb](https://github.com/vinayakkulkarni/v-intl/commit/96594eb82325eff88d4fb24c6992308ad6c2e557))
+
+
+### Miscellaneous
+
+* **deps-dev:** bump lint-staged ([#1894](https://github.com/vinayakkulkarni/v-intl/issues/1894)) ([9d40718](https://github.com/vinayakkulkarni/v-intl/commit/9d407189a82383ffe087abc9022caf58ab2744d8))
+* **deps-dev:** bump the npm-development group across 1 directory with 2 updates ([#1901](https://github.com/vinayakkulkarni/v-intl/issues/1901)) ([87130a4](https://github.com/vinayakkulkarni/v-intl/commit/87130a4ddf3dbcb029818178fd4219a641ffeca7))
+* **deps-dev:** bump the npm-development group across 1 directory with 4 updates ([#1886](https://github.com/vinayakkulkarni/v-intl/issues/1886)) ([0273a57](https://github.com/vinayakkulkarni/v-intl/commit/0273a579db023ccac29d8d93e7837d09cd647092))
+* **deps-dev:** bump the npm-development group with 2 updates ([#1881](https://github.com/vinayakkulkarni/v-intl/issues/1881)) ([545000e](https://github.com/vinayakkulkarni/v-intl/commit/545000e6fb8882f9cfd78828a8c6910e6db9296d))
+* **deps-dev:** bump the npm-development group with 2 updates ([#1888](https://github.com/vinayakkulkarni/v-intl/issues/1888)) ([465665c](https://github.com/vinayakkulkarni/v-intl/commit/465665c895ef3d262c293c241acfbb8af1c87dc7))
+* **deps-dev:** bump the npm-development group with 2 updates ([#1889](https://github.com/vinayakkulkarni/v-intl/issues/1889)) ([e47a48e](https://github.com/vinayakkulkarni/v-intl/commit/e47a48e081eadbc97d82310ad8e7f9320cfd7197))
+* **deps-dev:** bump the npm-development group with 2 updates ([#1892](https://github.com/vinayakkulkarni/v-intl/issues/1892)) ([8a801ec](https://github.com/vinayakkulkarni/v-intl/commit/8a801ec6492ae8558fe5a57ddb528be747e9afad))
+* **deps-dev:** bump the npm-development group with 2 updates ([#1896](https://github.com/vinayakkulkarni/v-intl/issues/1896)) ([0d68ec5](https://github.com/vinayakkulkarni/v-intl/commit/0d68ec5337f4eda76c91f6979cf7971b83a67d0e))
+* **deps-dev:** bump the npm-development group with 3 updates ([#1878](https://github.com/vinayakkulkarni/v-intl/issues/1878)) ([6d80bf0](https://github.com/vinayakkulkarni/v-intl/commit/6d80bf032d4007bbc957fdb99342f8e661f21009))
+* **deps-dev:** bump the npm-development group with 3 updates ([#1903](https://github.com/vinayakkulkarni/v-intl/issues/1903)) ([1cc0dc5](https://github.com/vinayakkulkarni/v-intl/commit/1cc0dc5b8e517c2fb60c9b7473d6252ca55d4cde))
+* **deps-dev:** bump the npm-development group with 3 updates ([#1907](https://github.com/vinayakkulkarni/v-intl/issues/1907)) ([d4e6cb3](https://github.com/vinayakkulkarni/v-intl/commit/d4e6cb3470b4b8c11a79695d9ae79295caed7e4d))
+* **deps-dev:** bump wrangler ([#1876](https://github.com/vinayakkulkarni/v-intl/issues/1876)) ([21b0eed](https://github.com/vinayakkulkarni/v-intl/commit/21b0eedafeb00aeee1ccc5306f8e6bad7275addc))
+* **deps-dev:** bump wrangler ([#1884](https://github.com/vinayakkulkarni/v-intl/issues/1884)) ([bfa9c2f](https://github.com/vinayakkulkarni/v-intl/commit/bfa9c2f6225446a8a6ff1484b14de4c0be60dfd6))
+* **deps-dev:** bump wrangler ([#1893](https://github.com/vinayakkulkarni/v-intl/issues/1893)) ([8a547c6](https://github.com/vinayakkulkarni/v-intl/commit/8a547c6dba068dc5cc4b015097a4baa0af0036d6))
+* **deps-dev:** bump wrangler ([#1895](https://github.com/vinayakkulkarni/v-intl/issues/1895)) ([09833e9](https://github.com/vinayakkulkarni/v-intl/commit/09833e9133d03d2ec493f1ab953f27fde05ccf8f))
+* **deps-dev:** bump wrangler ([#1906](https://github.com/vinayakkulkarni/v-intl/issues/1906)) ([4eb5fa6](https://github.com/vinayakkulkarni/v-intl/commit/4eb5fa64618e73fc9abec4bc964e0c08228007a4))
+
 ## [4.0.1](https://github.com/vinayakkulkarni/v-intl/compare/v4.0.0...v4.0.1) (2026-10-28)
 
 
