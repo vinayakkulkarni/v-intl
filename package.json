@@ -50,8 +50,8 @@
     "prepare": "is-ci || husky"
   },
   "dependencies": {
-    "@formatjs/intl-durationformat": "^0.13.2",
-    "vue": "^3.5.46"
+    "@formatjs/intl-durationformat": "^0.13.3",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
