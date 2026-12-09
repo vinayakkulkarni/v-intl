@@ -22,7 +22,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.14",
-    "wrangler": "^4.169.0"
+    "vue-tsc": "^3.4.0",
+    "wrangler": "^4.171.0"
   }
 }
