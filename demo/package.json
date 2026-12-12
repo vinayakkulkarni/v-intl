@@ -13,16 +13,16 @@
     "typecheck": "nuxt prepare && vue-tsc -b --noEmit"
   },
   "dependencies": {
-    "@nuxtjs/color-mode": "^4.1.0",
+    "@nuxtjs/color-mode": "^4.2.0",
     "@vinayakkulkarni/v-intl": "workspace:*",
-    "nuxt": "^4.7.0",
-    "vue": "^3.5.46"
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.14",
-    "wrangler": "^4.169.0"
+    "vue-tsc": "^3.4.1",
+    "wrangler": "^4.173.1"
   }
 }

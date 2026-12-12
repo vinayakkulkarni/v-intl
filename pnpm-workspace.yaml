@@ -3,11 +3,6 @@
 packages:
   - demo
 
-# Nuxt 4.5+ runs on unhead v3. Keep one copy on the release that fixed the
-# Cloudflare preset build break (nuxt/nuxt#35670).
-overrides:
-  unhead: '>=3.4.3'
-
 minimumReleaseAgeExclude:
   - '@nuxt/*'
   - nuxt
